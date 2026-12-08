@@ -936,7 +936,6 @@ hr.section {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
   grid-auto-flow: row;
-  justify-content: space-evenly;
   gap: 2vw;
   margin: 2vw;
   align-items: center;
@@ -946,7 +945,8 @@ hr.section {
 
 .Reviews_items {
   margin: auto;
-  text-align: center;
+  display: flex;
+  justify-content: center;
   
   img{
   width: clamp(20vw, 100%, 70vw);
