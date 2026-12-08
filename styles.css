@@ -932,6 +932,30 @@ hr.section {
 
 /* Other programs */
 
+.Reviews {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+  grid-auto-flow: row;
+  justify-content: space-evenly;
+  gap: 2vw;
+  margin: 2vw;
+
+  align-items: center;
+  justify-items: center;
+  overflow: hidden;
+}
+
+.Reviews_items {
+  margin: auto;
+  text-align: center;
+  
+  img{
+  width: clamp(20vw, 100%, 70vw);
+  height: auto;
+  border-radius: 2vw;
+  }
+}
+
 .Three-shows {
   width: 100%;
   height: auto;
